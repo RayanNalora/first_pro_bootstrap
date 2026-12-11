@@ -1,0 +1,10 @@
+
+function Button({name}) {
+  return (
+    <div>
+    <button type="button" className="btn btn-primary border-0 mt-5 mb-5 " style={{borderRadius:"19px" , background:"orange-200" ,backgroundColor:"#f8d89e"  ,color:'#d36a45' }}>{name}</button>
+    </div>
+  )
+}
+
+export default Button
